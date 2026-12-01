@@ -1,8 +1,29 @@
-=== Student Grade Tracker ===
-1. Add student
-2. Record grade
-3. View report
-4. Exit
-Choose an option: 1
-Enter student name: Alice
-Alice was added successfully.
+# Project Name
+
+## Description
+A brief description of the project and its purpose.
+
+## Features
+- Easy to use
+- Simple design
+- User-friendly
+
+## Installation
+
+1. Clone the repository.
+2. Install the required dependencies.
+3. Run the application.
+
+## Usage
+Instructions on how to use the application.
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+## Author
+Your Name
+
+## License
+Add your project license here.
