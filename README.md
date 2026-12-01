@@ -18,7 +18,7 @@ A brief description of the project and its purpose.
 Instructions on how to use the application.
 
 ## Technologies Used
-- HTML
+- [HTML](https://www.google.com/)
 - CSS
 - JavaScript
 
